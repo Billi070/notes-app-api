@@ -1,0 +1,13 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Go test coverage and binaries
+coverage.out
+*.test
+*.out
+notes-app-api
+
+# macOS files
+.DS_Store
